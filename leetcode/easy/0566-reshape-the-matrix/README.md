@@ -47,9 +47,9 @@ int matColSize[] = {2, 2};int r = 2;int c = 4;Output: [[1,2],[3,4]]
 ## Solution
 
 **Language:** C  
-**Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 15.8 MB (beats 31.67%)  
-**Submitted:** 2026-12-02T17:55:15.659Z  
+**Runtime:** 0 ms  
+**Memory:** 8.4 MB  
+**Submitted:** 2026-12-02T17:55:28.101Z  
 
 ```c
 
